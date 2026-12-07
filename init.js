@@ -22,8 +22,8 @@ localRequirejs('rightActions');
 
 var STRIP_ID = 'righttoolbuttons';
 var HOST_ID = 'rightActionsButtons';
-/* Resolved to skin/icon/rightActions.svg, the file the add-on ships. */
-var ADD_ICON = 'rightActions';
+/* Resolved to skin/icon/rightPlus.svg, the file the add-on ships. */
+var ADD_ICON = 'rightPlus';
 
 var OVERLAY_ID = 'rightActionsOverlay';
 var STYLE_ID = 'rightActionsStyles';
@@ -439,7 +439,7 @@ function openPicker() {
     buttons.appendChild(cancel);
 
     var foot = newElement('div', 'raFoot');
-    foot.appendChild(newElement('div', 'raBuild', 'Right Actions 0.2.4'));
+    foot.appendChild(newElement('div', 'raBuild', 'Right Actions 0.2.5'));
     foot.appendChild(buttons);
     body.appendChild(foot);
 

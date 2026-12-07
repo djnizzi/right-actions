@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.5 — 2026-12-07
+
+### Changed
+
+- The + button has a new icon, `skin/icon/rightPlus.svg`, drawn at whatever
+  size the strip asks for. The add-on logo is unchanged and still comes from
+  `skin/icon/rightActions.svg`.
+- Like the logo, the new button icon has no fill of its own: its paths carry
+  `class="textColor"`, so the skin colours it and it follows light and dark
+  themes instead of freezing a colour from the artwork.
+
 ## 0.2.4 — 2026-11-23
 
 ### Changed

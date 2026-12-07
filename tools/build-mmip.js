@@ -24,7 +24,8 @@ var ENTRIES = [
     'info.json',
     'init.js',
     'rightActions.js',
-    'skin/icon/rightActions.svg'
+    'skin/icon/rightActions.svg',
+    'skin/icon/rightPlus.svg'
 ];
 
 function copyInto(from, to) {
